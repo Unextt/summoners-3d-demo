@@ -34,3 +34,7 @@ uses local 24 kHz PCM buffers, with no runtime synthesis or internet dependency.
 
 ## 3D RPG Act I — anime portrait
 `ui/icons/anime_hero.webp`: original AI-assisted anime character illustration (ChatGPT ImageGen), created on 2026-12-24 and adapted to match the separately created 3D hero model. Master in the private project art-source archive; an optimized 128×128 WebP is shipped. No third-party character design or game artwork is used.
+
+## 3D RPG Act II — TEST 5 launch art and map icons
+`catacombs-key-art.webp`: original anime fantasy launch-screen illustration generated for this game by ChatGPT ImageGen on 2026-12-24, using the existing summoner portrait as the character design reference. Illustration, not a gameplay screenshot. Original is preserved in the editable art source.
+`ui/icons/catacombs.png` and `ui/icons/crypt.png`: reused from the original Legacy of Summoners V0.36.25 region and dungeon artwork (assets/region/region_1.png and assets/dungeon/crypt.png); original project's attribution is retained.

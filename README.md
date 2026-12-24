@@ -5,3 +5,5 @@ Standalone mobile Godot 4.8 WebGL2 single-thread game preview. Open in a modern 
 Game files only. Godot Engine MIT and third-party credits are included next to the build. No personal data, existing saves, or private source workspace included.
 
 TEST 4: adjustable rendering scales (1×, 1.5× standard, 2× high; bounded pixel budgets and actual device DPR), clearer Cyrillic HUD, backed action labels, readable wrapped objectives, cel-shaded characters and richer scenery. Gameplay/save schema unchanged. Physical device performance still requires testing.
+
+TEST 5 adds a second campaign region, Forgotten Catacombs, and its repeatable Deep Crypt dungeon. New quest chain, enemies and encounter mechanics, more gear, polished mobile map/menus, layered attack effects, and original illustrated launch screen. It remains a work-in-progress port, not the complete campaign. Existing 3D save slots are preserved.
