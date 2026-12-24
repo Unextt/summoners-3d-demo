@@ -44,3 +44,6 @@ The item-specific and enemy-specific thumbnails in `ui/icons/item-*.webp` and `u
 
 ## 3D RPG Act II — TEST 7 original item and material artwork
 `ui/icons/item-*.webp` now includes the 45 real original catalog models at required levels 1–10 (including the original drop-only relic artwork, not newly obtainable from incorrect sources), optimized to at most 128 px. Legacy model originals come from `assets/equipment/<model>.png`, Art32 originals from `assets/equipment/loot32/<art32>.webp`. The 21 real material/consumable thumbnail sources are `assets/resource/*.png`, optimized to 96 px under `ui/icons/resource-*.webp`. Original project's attribution is retained; missing higher-level or variant artwork uses the appropriate existing family/slot icon, not new fabricated item art. No external imagery is introduced.
+
+## TEST 8 — оригинальные визуальные референсы
+3D-модели стилизованы по оригинальным портретам рас и иконкам противников Legacy of Summoners V0.36.25. Обложка запуска и эмблема — оригинальные assets/r11art/menu.webp и assets/r11art/menu-logo.webp, скопированы без изменений; прежние мастер-иллюстрации сохранены.

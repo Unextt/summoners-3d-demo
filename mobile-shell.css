@@ -20,11 +20,11 @@ html,body{height:100%;width:100%;margin:0;background:#111b20;color:#e4e6d9;overf
 .graphics-label{display:flex;align-items:center;justify-content:center;gap:10px;font:600 15px system-ui;margin:6px auto;color:#f5e4bd}.graphics-label select{min-height:44px;background:#1a2934;color:#fff4d8;border:1px solid #c8a572;border-radius:6px;padding:4px 10px;font:600 15px system-ui}.game-running .graphics-label{display:none}
 
 /* TEST 5 launch art: text sits in an independent opaque-enough lane, never on a face. */
-#launch{background:#091822 url('catacombs-key-art.webp?v=7') center right/cover no-repeat;place-items:center start;text-align:left;overflow:auto}
+#launch{background:#091822 url('original-menu.webp?v=8') right center/auto 185% no-repeat;place-items:center start;text-align:left;overflow:auto}
 #launch::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,15,23,.94) 0%,rgba(5,15,23,.87) 28%,rgba(5,15,23,.56) 47%,rgba(5,15,23,.05) 70%);pointer-events:none}
 .launch-card{position:relative;max-width:490px;width:50%;max-height:100%;margin-left:max(20px,env(safe-area-inset-left));padding:12px 12px 12px 0;overflow:auto;text-align:left}
 .launch-kicker{display:flex;align-items:center;gap:6px;color:#e3c991;font-weight:700;letter-spacing:1.55px}
-.launch-seal{font-size:18px;color:#efd59e}
+.launch-seal{width:28px;height:28px;display:block;object-fit:contain;flex:0 0 auto}
 #launch h1{font-size:clamp(23px,3.8vw,42px);line-height:1.02;letter-spacing:.1px;font-weight:700;color:#fff4d5;text-shadow:0 2px 6px #000}
 #launch .launch-sub{font:600 clamp(17px,2.4vw,25px)/1.2 Georgia,serif;color:#b9dbe4;margin:6px 0 8px!important}
 #launch .launch-note{font:14px/1.35 system-ui;color:#d4dfe8;margin:0 0 8px;max-width:340px}
@@ -36,7 +36,7 @@ html,body{height:100%;width:100%;margin:0;background:#111b20;color:#e4e6d9;overf
 #launch .launch-version{margin-top:5px;letter-spacing:.3px;color:#aabfca}
 #launch #boot-error{background:#1d212e;padding:5px 8px;border-radius:5px}
 @media (orientation:landscape) and (max-height:350px){.launch-card{padding:9px 10px 9px 0}.launch-note{display:none}.launch-kicker{margin-bottom:3px}#launch h1{font-size:clamp(22px,3.5vw,36px)}#launch .launch-sub{margin:4px 0!important}.graphics-label{margin:2px 0}.launch-version{font-size:10px}}
-@media (orientation:portrait){#launch{place-items:center;text-align:center;background-position:68% center}#launch::before{background:linear-gradient(0deg,#07141bf7 16%,#07141bdc 45%,#07141b45 95%)}.launch-card{margin:0;width:calc(100% - 32px);max-width:390px;padding:18px;text-align:center;border:1px solid #ceb17c55;border-radius:12px;background:#07141dc7}.launch-kicker,.graphics-label{justify-content:center}#boot-phase{margin:6px auto}.launch-note{margin-inline:auto!important}}
+@media (orientation:portrait){#launch{place-items:center;text-align:center;background-position:50% center;background-size:cover}#launch::before{background:linear-gradient(0deg,#07141bf7 16%,#07141bdc 45%,#07141b45 95%)}.launch-card{margin:0;width:calc(100% - 32px);max-width:390px;padding:18px;text-align:center;border:1px solid #ceb17c55;border-radius:12px;background:#07141dc7}.launch-kicker,.graphics-label{justify-content:center}#boot-phase{margin:6px auto}.launch-note{margin-inline:auto!important}}
 .graphics-label select{-webkit-appearance:none;appearance:none;color-scheme:dark;background-color:#0b1c29!important;color:#fff4d8!important;padding-right:28px;background-image:linear-gradient(45deg,transparent 50%,#e7d4a9 50%),linear-gradient(135deg,#e7d4a9 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .graphics-label select option{background:#0b1c29;color:#fff4d8}
 

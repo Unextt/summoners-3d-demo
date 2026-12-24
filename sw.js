@@ -1,8 +1,8 @@
 /* Standalone 3D demo scope only. Never intercept the original 2D game's path. */
-const VERSION='7';
+const VERSION='8';
 const PREFIX='summoners3d-offline-';const CACHE=PREFIX+VERSION;
 const root=new URL('./',self.registration.scope);
-const versioned=['mobile-shell.css','mobile-shell.js','catacombs-key-art.webp','index.js','index.engine.gzdata','index.pck'];
+const versioned=['mobile-shell.css','mobile-shell.js','original-menu.webp','original-logo.webp','index.js','index.engine.gzdata','index.pck'];
 const fixed=['index.audio.worklet.js','index.audio.position.worklet.js','index.icon.png','index.apple-touch-icon.png','index.png','manifest.webmanifest','icon-192.png','icon-512.png'];
 const launchURL=new URL('./?v='+VERSION,root).href;
 const assets=[launchURL,...versioned.map(n=>new URL(n+'?v='+VERSION,root).href),...fixed.map(n=>new URL(n,root).href)];

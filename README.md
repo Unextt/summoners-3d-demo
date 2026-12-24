@@ -1,14 +1,11 @@
 # Legacy of Summoners — 3D mobile RPG preview
+Separate standalone Godot 4.8 WebGL2 single-thread game preview, landscape. The original 2D game V0.36.25 is the reference for mechanics, data, names and artwork; only the engine and 3D presentation change. The playable campaign currently comprises Forest of Awakening and Forgotten Catacombs, plus two three-room dungeons. The full original game has not yet been ported.
 
-Standalone Godot 4.8 WebGL2 single-thread game preview. Landscape. This is a separate 3D port, not a finished replacement for the original game. Playable campaign is the Forest of Awakening and Forgotten Catacombs, plus two three-room dungeons. The original 2D project and saves are not modified.
+TEST 8 — Облики оригинала:
+- Three distinct 3D hero race models inspired by their corresponding exact original portraits; actual race portrait is also visible in the HUD. Correct appearance after choosing race, travel, loading a hero or restoring backup.
+- Original-icon-inspired 3D silhouettes for rats, wolves and bonded companion, forest guardian and root creatures, skeletons, winged shadow fairy, armored crypt guard, crypt wraith, warden and hooded lich. Mobile-friendly stylized geometry, colors, armor and signature details rather than pixel-identical renders. Mentor remains a matching fantasy-style NPC because no unique original portrait was identified.
+- Original Legacy of Summoners portal menu illustration and emblem on launch, copied unchanged. Previous animated 3D environment and all TEST7 item systems retained.
+- TEST7 original data pools (461 models catalog, level-appropriate gear), rarity and item properties, materials/forge/shop/stone/dungeon slot selection intact. Combat/profession/pet/card/rift/later campaign still being ported.
+- Same 3D profile schema3, userdir and save slot names; backups schema2 and schema3 retained. Current activated worker verifies exact versioned menu and assets. Browser simulations are not a physical iPhone test.
 
-TEST 7 — Оригинальная добыча:
-- Authentic V0.36.25 catalog data (461 models), level-based ordinary pools (17 at levels 1–5, 27 at 6–9, 43 at level 10), 10% ordinary equipment and guaranteed boss drop, exact 45/55 legacy/new-model mix, six original quality ranks with original level-dependent odds.
-- Individual item instances, independently rolled properties, original level/rank, authentic artwork for the currently obtainable gear. The previous earned 3D items and upgrade investment migrate without rerolling or losing equipment.
-- Original resource drop rolls, current basic shop prices, targeted dungeon slot and bonus rolls. Original forge rules with materials, probabilities, risk/protection, repair, quality grade, sale/salvage and socketed soul stones. Loot panel pages large model pools, rarity and resource probabilities and actual rewards.
-- 3D combat uses real item stat effects with the existing moving-encounter balance. The entire original combat/profession/pet/boss-card/relic/wings/rifts and later-region systems are not yet ported; collected cards and materials for future systems are retained, not presented as already active skills. FATE models unlock in original from level 15; current playable enemies are up to level 10.
-- Current 3D profiles and TEST6 local backup file migrate to schema 3 without erasing prior slots. Current activated worker precaches the version-specific bootstrap and assets; physical iPhone Files transfer/performance not certified.
-
-Close an old tab and open the new link online, never clear data. Use the local backup tool from title/pause before moving to another browser or installed Home Screen web app.
-
-Game files only. Godot Engine MIT and asset credits are included next to the build. No personal data, existing player saves or private source workspace included.
+Close an old tab and open the new link online, never clear data. Use the local backup tool from title/pause before moving to another browser or installed Home Screen web app. Game files only; original 2D game and player saves remain separate.
