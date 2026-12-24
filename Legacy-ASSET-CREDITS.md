@@ -47,3 +47,6 @@ The item-specific and enemy-specific thumbnails in `ui/icons/item-*.webp` and `u
 
 ## TEST 8 — оригинальные визуальные референсы
 3D-модели стилизованы по оригинальным портретам рас и иконкам противников Legacy of Summoners V0.36.25. Обложка запуска и эмблема — оригинальные assets/r11art/menu.webp и assets/r11art/menu-logo.webp, скопированы без изменений; прежние мастер-иллюстрации сохранены.
+
+## TEST10 — canonical active art from V0.36.25
+The original published game commit ca6366098a64e29a288fdd70aa8c53680a6002aa is the reference. Copied actual `assets/battle-scene/portraits/{seeker,mage,warrior,summoner}.webp`, profession emblems and the original embedded `.stone-art` atlas (640×384, unchanged) into the 3D HUD. Race selection uses exact active `assets/ui12/race-{shadow,dawn,wild}.webp` emblems, not obsolete portraits. All 461 equipment images resolved using original `R10eAssets.gear`/`gearArt` and optimized as 96px thumbnails; per-model source and thumbnail SHA-256 recorded in QA/asset10. Four new hand-shaped 3D hero meshes interpret actual original battle hero references; no external game art. Existing attribution retained.
