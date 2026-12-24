@@ -20,7 +20,7 @@ html,body{height:100%;width:100%;margin:0;background:#111b20;color:#e4e6d9;overf
 .graphics-label{display:flex;align-items:center;justify-content:center;gap:10px;font:600 15px system-ui;margin:6px auto;color:#f5e4bd}.graphics-label select{min-height:44px;background:#1a2934;color:#fff4d8;border:1px solid #c8a572;border-radius:6px;padding:4px 10px;font:600 15px system-ui}.game-running .graphics-label{display:none}
 
 /* TEST 5 launch art: text sits in an independent opaque-enough lane, never on a face. */
-#launch{background:#091822 url('catacombs-key-art.webp?v=6') center right/cover no-repeat;place-items:center start;text-align:left;overflow:auto}
+#launch{background:#091822 url('catacombs-key-art.webp?v=7') center right/cover no-repeat;place-items:center start;text-align:left;overflow:auto}
 #launch::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,15,23,.94) 0%,rgba(5,15,23,.87) 28%,rgba(5,15,23,.56) 47%,rgba(5,15,23,.05) 70%);pointer-events:none}
 .launch-card{position:relative;max-width:490px;width:50%;max-height:100%;margin-left:max(20px,env(safe-area-inset-left));padding:12px 12px 12px 0;overflow:auto;text-align:left}
 .launch-kicker{display:flex;align-items:center;gap:6px;color:#e3c991;font-weight:700;letter-spacing:1.55px}

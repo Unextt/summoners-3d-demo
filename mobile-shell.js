@@ -1,7 +1,7 @@
 (function(){
   'use strict';
   const canvas=document.getElementById('canvas'),launch=document.getElementById('launch'),phase=document.getElementById('boot-phase'),progress=document.getElementById('loading-progress'),start=document.getElementById('start-game'),retry=document.getElementById('retry-game'),failure=document.getElementById('boot-error');
-  const version='6', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
+  const version='7', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
   const quality=document.getElementById('graphics-quality');
   let preset='balanced';
   try {const saved=localStorage.getItem('summoners3d-quality');if(['fast','balanced','high'].includes(saved))preset=saved;}catch(e){}
