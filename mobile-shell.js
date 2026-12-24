@@ -1,8 +1,12 @@
 (function(){
   'use strict';
   const canvas=document.getElementById('canvas'),launch=document.getElementById('launch'),phase=document.getElementById('boot-phase'),progress=document.getElementById('loading-progress'),start=document.getElementById('start-game'),retry=document.getElementById('retry-game'),failure=document.getElementById('boot-error');
-  const version='3', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
-  const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  const version='4', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
+  const quality=document.getElementById('graphics-quality');
+  let preset='balanced';
+  try {const saved=localStorage.getItem('summoners3d-quality');if(['fast','balanced','high'].includes(saved))preset=saved;}catch(e){}
+  quality.value=preset;
+  quality.addEventListener('change',function(){preset=quality.value;try{localStorage.setItem('summoners3d-quality',preset);}catch(e){}resize(true);});
   let starting=false,running=false,failed=false,watch=0,resizeTimer=0,phaseCode='PREP',engineLoaded=false;
   function message(t,code){phase.textContent=t;if(code)phaseCode=code;}
   function errorText(e){return String(e && (e.message||e.reason||e) || 'неизвестная ошибка').replace(/[\r\n]+/g,' ').slice(0,200);}
@@ -18,7 +22,10 @@
     const safe=getComputedStyle(document.getElementById('safe-area-probe'));
     const left=Math.round(parseFloat(safe.paddingLeft)||0),right=Math.round(parseFloat(safe.paddingRight)||0),top=Math.round(parseFloat(safe.paddingTop)||0),bottom=Math.round(parseFloat(safe.paddingBottom)||0);
     if(!force && (starting||running) && w<=h)return; // do not recreate GL framebuffer while portrait cover is up
-    const cw=Math.max(1,w-left-right),ch=Math.max(1,h-top-bottom),dpr=ios?1:Math.min(1.5,window.devicePixelRatio||1);
+    const cw=Math.max(1,w-left-right),ch=Math.max(1,h-top-bottom),actual=window.devicePixelRatio||1;
+    const settings={fast:[1,450000],balanced:[1.5,850000],high:[2,1350000]}[preset];
+    const dpr=Math.max(0.75,Math.min(actual,settings[0],Math.sqrt(settings[1]/(cw*ch))));
+    canvas.dataset.quality=preset;canvas.dataset.renderScale=dpr.toFixed(2);
     canvas.style.left=(Math.floor(v?v.offsetLeft:0)+left)+'px';canvas.style.top=(Math.floor(v?v.offsetTop:0)+top)+'px';canvas.style.width=cw+'px';canvas.style.height=ch+'px';
     const pw=Math.floor(cw*dpr),ph=Math.floor(ch*dpr);if(canvas.width!==pw)canvas.width=pw;if(canvas.height!==ph)canvas.height=ph;
   }
@@ -59,7 +66,7 @@
   start.onclick=async function(){
     if(starting||running||failed||!landscape())return;
     if(!baseFetch||typeof WebAssembly==='undefined'){fail('FEATURE','Браузер не поддерживает WebAssembly или Fetch.');return;}
-    starting=true;start.hidden=true;progress.hidden=false;message('Загрузка игрового движка…','SCRIPT');resize(true);
+    starting=true;quality.disabled=true;start.hidden=true;progress.hidden=false;message('Загрузка игрового движка…','SCRIPT');resize(true);
     watch=setTimeout(function(){fail('TIMEOUT_'+phaseCode,'Загрузка не завершилась за 75 секунд. Проверь интернет и повтори.');},75000);
     try{
       await loadEngine();if(failed)return;

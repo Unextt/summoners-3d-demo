@@ -1,5 +1,5 @@
 /* Standalone 3D demo scope only. Never intercept the original 2D game's path. */
-const VERSION='3';
+const VERSION='4';
 const PREFIX='summoners3d-offline-';const CACHE=PREFIX+VERSION;
 const root=new URL('./',self.registration.scope);
 const versioned=['mobile-shell.css','mobile-shell.js','index.js','index.engine.gzdata','index.pck'];
