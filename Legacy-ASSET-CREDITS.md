@@ -31,3 +31,6 @@ No samples, recordings, pre-existing music or external sound libraries are used.
 Rebuild with python3 tools/pulse_audio.py (NumPy and SciPy). The source combines
 shaped noise, resonant partials, short impacts and convolution tails. Game playback
 uses local 24 kHz PCM buffers, with no runtime synthesis or internet dependency.
+
+## 3D RPG Act I — anime portrait
+`ui/icons/anime_hero.webp`: original AI-assisted anime character illustration (ChatGPT ImageGen), created on 2026-12-24 and adapted to match the separately created 3D hero model. Master in the private project art-source archive; an optimized 128×128 WebP is shipped. No third-party character design or game artwork is used.

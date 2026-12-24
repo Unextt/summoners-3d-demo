@@ -1,5 +1,5 @@
-# Legacy of Summoners — Wolf Glen (3D experiment)
+# Legacy of Summoners — Forest of Awakening (3D Act I prototype)
 
-Standalone experimental Godot 4.8 WebGL2 single-thread mobile demo. Open in a modern browser in landscape orientation. This is a separate playable prototype, not an update to the original Legacy of Summoners.
+Standalone mobile Godot 4.8 WebGL2 single-thread game preview. Open in a modern browser in landscape orientation. This is the first completed playable region, not yet a full port of the original Legacy of Summoners. Start at the Seekers' Refuge, choose a race, talk to Elira, hunt and equip items, train skills, tame the wolf and defeat the forest guardian and roots dungeon. The previous TEST 2 3D profile is migrated on the same origin; the original 2D game and its saves remain separate.
 
 Game files only. Godot Engine MIT and third-party credits are included next to the build. No personal data, existing saves, or private source workspace included.

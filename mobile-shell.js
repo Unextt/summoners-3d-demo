@@ -1,7 +1,7 @@
 (function(){
   'use strict';
   const canvas=document.getElementById('canvas'),launch=document.getElementById('launch'),phase=document.getElementById('boot-phase'),progress=document.getElementById('loading-progress'),start=document.getElementById('start-game'),retry=document.getElementById('retry-game'),failure=document.getElementById('boot-error');
-  const version='2', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
+  const version='3', baseFetch=window.fetch && window.fetch.bind(window), expected=32012415;
   const ios=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   let starting=false,running=false,failed=false,watch=0,resizeTimer=0,phaseCode='PREP',engineLoaded=false;
   function message(t,code){phase.textContent=t;if(code)phaseCode=code;}
@@ -70,6 +70,10 @@
       const engine=new Engine(config);
       await engine.startGame({onProgress:function(cur,total){if(cur>0&&total>0){progress.max=total;progress.value=cur;}else progress.removeAttribute('value');},onPrintError:function(){console.error.apply(console,arguments);},onExit:function(code){if(!running||code)fail('EXIT','Движок завершился: '+code);}});
       if(failed)return;clearTimeout(watch);message('Мир загружен','READY');running=true;starting=false;document.body.classList.add('game-running');launch.hidden=true;canvas.focus();schedule();
+      // Cache the playable build only on the separate public demo path (never private auth pages or the 2D game).
+      if ('serviceWorker' in navigator && location.pathname.startsWith('/summoners-3d-demo/')) {
+        navigator.serviceWorker.register('./sw.js?v='+version,{scope:'./'}).catch(function(e){console.warn('Offline cache unavailable',e);});
+      }
     }catch(e){fail('INIT',e);}
   };
   resize(false);state();window.__summonersBootReady=true;
