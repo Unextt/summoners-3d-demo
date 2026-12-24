@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-  <title>Призыватели 3D — Забытые катакомбы</title>
+  <title>Призыватели 3D — Свободная охота</title>
   <style>html,body{height:100%;margin:0;background:#172b28;color:#f5e4bd;font:16px system-ui,sans-serif;overflow:hidden}#launch{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:20px;box-sizing:border-box;background:#172b28;z-index:10}#launch[hidden]{display:none}#launch h1{font:600 26px Georgia,serif;margin:0 0 8px}#launch p{margin:8px 0}#launch button{min-height:48px;padding:8px 24px;font:600 16px system-ui;cursor:pointer}#loading-progress{max-width:90vw}#canvas{position:absolute;display:block;touch-action:none}#orientation{display:none}#boot-error[hidden],#loading-progress[hidden],#start-game[hidden],#retry-game[hidden]{display:none}</style>
-  <link rel="stylesheet" href="mobile-shell.css?v=5">
+  <link rel="stylesheet" href="mobile-shell.css?v=6">
   <link rel="icon" type="image/png" href="icon-192.png">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#172b28">
@@ -18,8 +18,8 @@
     <div class="launch-card">
       <div class="launch-kicker"><span class="launch-seal">✦</span> LEGACY OF SUMMONERS</div>
       <h1>ПРИЗЫВАТЕЛИ 3D</h1>
-      <p class="launch-sub">Забытые катакомбы</p>
-      <p class="launch-note">Сразись с древними стражами. Приручи волка. Продолжи свой путь.</p>
+      <p class="launch-sub">Свободная охота</p>
+      <p class="launch-note">Выбирай противника, изучай добычу и усиливай героя.</p>
       <p id="boot-phase" role="status" aria-live="polite">Подготовка запуска…</p>
       <progress id="loading-progress" hidden></progress>
       <label class="graphics-label" for="graphics-quality">Графика <select id="graphics-quality"><option value="fast">Быстрая · 1×</option><option value="balanced" selected>Чёткая · 1,5×</option><option value="high">Высокая · 2×</option></select></label>
@@ -27,11 +27,24 @@
       <p id="boot-error" hidden></p>
       <button id="retry-game" type="button" hidden>Повторить запуск</button>
       <noscript><p>Для игры необходимо включить JavaScript.</p></noscript>
-      <div class="launch-version">Мобильная сборка · ACT I–II · TEST 5 · Новый регион</div>
+      <div class="launch-version">Мобильная сборка · ACT I–II · TEST 6 <span data-offline-status role="status">· Офлайн не проверен</span></div>
     </div>
   </div>
+  <dialog id="backup-dialog" aria-labelledby="backup-heading">
+    <h2 id="backup-heading">Резервная копия героя</h2>
+    <p>Сохрани файл в «Файлы». Его можно открыть в другой вкладке или приложении с экрана «Домой».</p>
+    <button id="backup-export" type="button">Скачать сохранение</button>
+    <div id="backup-import-section">
+      <label for="backup-file">Выбрать файл сохранения</label>
+      <input id="backup-file" type="file" accept=".json,application/json">
+    </div>
+    <p data-offline-status role="status">Офлайн не проверен</p>
+    <p id="backup-feedback" role="status" aria-live="polite"></p>
+    <button id="backup-restore" type="button" hidden>Восстановить героя</button>
+    <button id="backup-close" type="button">Закрыть</button>
+  </dialog>
   <div id="orientation" aria-label="Поверни телефон"><svg viewBox="0 0 90 80" fill="none" stroke="currentColor" stroke-width="2"><rect x="33" y="7" width="27" height="50" rx="5"/><path d="M10 31a36 36 0 0 0 28 39m-9-9 10 9-12 4M69 8a25 25 0 0 1 11 22" stroke-linecap="round"/></svg><strong>Поверни телефон</strong><small>«Призыватели 3D»<br>Играй в горизонтальном режиме.</small></div>
-  <script>window.__summonersBootReady=false;window.__summonersConfig={"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2461980,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}; (function(){function fail(){if(window.__summonersBootReady)return;var m=document.getElementById('boot-phase');m.textContent='Не удалось загрузить модуль запуска. Обнови страницу.';var b=document.getElementById('retry-game');b.hidden=false;b.onclick=function(){location.reload()};}window.addEventListener('error',function(e){if(e.target&&e.target.id==='shell-script')fail();},true);setTimeout(function(){if(!window.__summonersBootReady)fail();},12000);})();</script>
-  <script id="shell-script" defer src="mobile-shell.js?v=5"></script>
+  <script>window.__summonersBootReady=false;window.__summonersConfig={"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2940332,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}; (function(){function fail(){if(window.__summonersBootReady)return;var m=document.getElementById('boot-phase');m.textContent='Не удалось загрузить модуль запуска. Обнови страницу.';var b=document.getElementById('retry-game');b.hidden=false;b.onclick=function(){location.reload()};}window.addEventListener('error',function(e){if(e.target&&e.target.id==='shell-script')fail();},true);setTimeout(function(){if(!window.__summonersBootReady)fail();},12000);})();</script>
+  <script id="shell-script" defer src="mobile-shell.js?v=6"></script>
 </body>
 </html>

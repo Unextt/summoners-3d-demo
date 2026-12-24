@@ -38,3 +38,6 @@ uses local 24 kHz PCM buffers, with no runtime synthesis or internet dependency.
 ## 3D RPG Act II — TEST 5 launch art and map icons
 `catacombs-key-art.webp`: original anime fantasy launch-screen illustration generated for this game by ChatGPT ImageGen on 2026-12-24, using the existing summoner portrait as the character design reference. Illustration, not a gameplay screenshot. Original is preserved in the editable art source.
 `ui/icons/catacombs.png` and `ui/icons/crypt.png`: reused from the original Legacy of Summoners V0.36.25 region and dungeon artwork (assets/region/region_1.png and assets/dungeon/crypt.png); original project's attribution is retained.
+
+## 3D RPG Act II — TEST 6 inventory and loot thumbnails
+The item-specific and enemy-specific thumbnails in `ui/icons/item-*.webp` and `ui/icons/enemy-*.webp` are optimized 128 px WebP versions of the corresponding existing Legacy of Summoners V0.36.25 art in `assets/equipment/*.png` (10 item variants: twig, staff, staff2, blade2, robe, robe2, helm2, boots2, ring2, belt2) and `assets/enemy/*.png` (11 enemy models: rat, wolf, guard, rootling, rootking, skel, shade, warden, cryptguard, cryptwraith, cryptlord). Original project attribution is retained. The change only improves readability and identification of real catalog records; no external game imagery is added.

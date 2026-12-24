@@ -20,7 +20,7 @@ html,body{height:100%;width:100%;margin:0;background:#111b20;color:#e4e6d9;overf
 .graphics-label{display:flex;align-items:center;justify-content:center;gap:10px;font:600 15px system-ui;margin:6px auto;color:#f5e4bd}.graphics-label select{min-height:44px;background:#1a2934;color:#fff4d8;border:1px solid #c8a572;border-radius:6px;padding:4px 10px;font:600 15px system-ui}.game-running .graphics-label{display:none}
 
 /* TEST 5 launch art: text sits in an independent opaque-enough lane, never on a face. */
-#launch{background:#091822 url('catacombs-key-art.webp?v=5') center right/cover no-repeat;place-items:center start;text-align:left;overflow:auto}
+#launch{background:#091822 url('catacombs-key-art.webp?v=6') center right/cover no-repeat;place-items:center start;text-align:left;overflow:auto}
 #launch::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,15,23,.94) 0%,rgba(5,15,23,.87) 28%,rgba(5,15,23,.56) 47%,rgba(5,15,23,.05) 70%);pointer-events:none}
 .launch-card{position:relative;max-width:490px;width:50%;max-height:100%;margin-left:max(20px,env(safe-area-inset-left));padding:12px 12px 12px 0;overflow:auto;text-align:left}
 .launch-kicker{display:flex;align-items:center;gap:6px;color:#e3c991;font-weight:700;letter-spacing:1.55px}
@@ -39,3 +39,17 @@ html,body{height:100%;width:100%;margin:0;background:#111b20;color:#e4e6d9;overf
 @media (orientation:portrait){#launch{place-items:center;text-align:center;background-position:68% center}#launch::before{background:linear-gradient(0deg,#07141bf7 16%,#07141bdc 45%,#07141b45 95%)}.launch-card{margin:0;width:calc(100% - 32px);max-width:390px;padding:18px;text-align:center;border:1px solid #ceb17c55;border-radius:12px;background:#07141dc7}.launch-kicker,.graphics-label{justify-content:center}#boot-phase{margin:6px auto}.launch-note{margin-inline:auto!important}}
 .graphics-label select{-webkit-appearance:none;appearance:none;color-scheme:dark;background-color:#0b1c29!important;color:#fff4d8!important;padding-right:28px;background-image:linear-gradient(45deg,transparent 50%,#e7d4a9 50%),linear-gradient(135deg,#e7d4a9 50%,transparent 50%);background-position:calc(100% - 14px) 50%,calc(100% - 9px) 50%;background-size:5px 5px;background-repeat:no-repeat}
 .graphics-label select option{background:#0b1c29;color:#fff4d8}
+
+/* Local save transfer: native browser file chooser, only on explicit action. */
+#backup-dialog{color:#f5e4bd;background:#122432;border:1px solid #e6c997;border-radius:12px;max-width:min(540px,calc(100% - 48px));max-height:calc(100% - 36px);box-sizing:border-box;overflow:auto;touch-action:auto;overscroll-behavior:contain;padding:16px;font:15px/1.4 system-ui,sans-serif}
+#backup-dialog::backdrop{background:#06121be8}
+#backup-dialog h2{font:600 22px/1.15 Georgia,serif;margin:0 0 6px}
+#backup-dialog p{margin:7px 0;overflow-wrap:anywhere}
+#backup-dialog button,#backup-dialog input{box-sizing:border-box;font:600 16px system-ui,sans-serif;min-height:44px;border:1px solid #cfb47d;border-radius:6px;padding:8px 12px;background:#244a5a;color:#fff4d5;margin:4px 4px 4px 0;max-width:100%;touch-action:manipulation}
+#backup-dialog button:disabled{opacity:.5}
+#backup-dialog label{display:block;font-weight:600;margin:6px 0 0}
+#backup-dialog [hidden]{display:none!important}
+#backup-restore{background:#78482f!important}
+
+body.backup-open{touch-action:auto}
+@media (orientation:landscape) and (max-height:350px){#backup-dialog{padding:10px 13px;max-height:calc(100% - 12px)}#backup-dialog h2{font-size:19px}#backup-dialog p{font-size:13px;margin:4px 0}#backup-dialog label{font-size:13px;margin:2px 0}#backup-dialog button,#backup-dialog input{margin:2px 3px 2px 0}}
